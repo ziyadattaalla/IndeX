@@ -1,8 +1,8 @@
-# IndeX — Local AI Smart Cursor for macOS
+# IndeX: Local AI Smart Cursor for macOS
 
-**IndeX** is a 100% local, privacy-first AI Smart Cursor for Apple Silicon Macs. Trigger it anywhere with a single key to write, edit, translate, manage files, control system settings, reply to emails, and teach repeatable workflows—powered entirely on-device using MLX (`Qwen3-4B-Instruct-2507-4bit`) and Apple's offline Speech & Vision frameworks.
+**IndeX** is a 100% local, privacy-first AI Smart Cursor for Apple Silicon Macs. Trigger it anywhere with a single key to write, edit, translate, manage files, control system settings, reply to emails, and teach repeatable workflows. Powered entirely on-device using MLX (`Qwen3-4B-Instruct-2507-4bit`) and Apple's offline Speech & Vision frameworks.
 
-> **Status: Public Beta (v0.1 — Phase 1 Foundation)**  
+> **Status: Public Beta (v0.1, Phase 1 Foundation)**  
 > IndeX runs locally on your Mac with zero cloud API keys, zero subscriptions, and zero telemetry. Read the [Roadmap](#roadmap) below to see what is shipping next.
 
 ---
@@ -10,19 +10,19 @@
 ## Features in v0.1 Beta
 
 - **Zero-Copy-Paste Highlight & Act**  
-  Highlight text in Word, Safari, Chrome, Mail, Notes, Slack, or PDFs and speak or type commands like *"translate this to French"*, *"make this executive and concise"*, or *"summarize this"*. Editable text is replaced in place; read-only text is summarized, copied to your clipboard, and previewed in the HUD—without clobbering your previous clipboard items.
+  Highlight text in Word, Safari, Chrome, Mail, Notes, Slack, or PDFs and speak or type commands like *"translate this to French"*, *"make this executive and concise"*, or *"summarize this"*. Editable text is replaced in place. Read-only text is summarized, copied to your clipboard, and previewed in the HUD without clobbering your previous clipboard items.
 
 - **2-Pass Fresh Writing at Cursor**  
-  Ask IndeX to draft titles, paragraphs, lists, letters, or essays right where your cursor sits—with automatic formatting support (*"write a paragraph about solar energy and make it bold and italic"*). Uses a Draft + Refine pass to improve clarity and tone.
+  Ask IndeX to draft titles, paragraphs, lists, letters, or essays right where your cursor sits, with automatic formatting support (*"write a paragraph about solar energy and make it bold and italic"*). Uses a Draft + Refine pass to improve clarity and tone.
 
 - **Two-Way Interactive Dynamic Island HUD**  
-  A notch-aware floating pill at the top of your screen with a 120Hz waveform. If essential details are missing (like asking to *"add a title"* in an empty doc) or before destructive actions (like moving files to Trash), IndeX pauses and asks you directly—reply by typing or holding Right Option (`⌥`).
+  A notch-aware floating pill at the top of your screen with a 120Hz waveform. If essential details are missing (like asking to *"add a title"* in an empty doc) or before destructive actions (like moving files to Trash), IndeX pauses and asks you directly. Reply by typing or holding Right Option (`⌥`).
 
 - **Blackboard Multi-Step Orchestrator**  
   Decomposes chained requests (*"summarize this and email it to alex@example.com"*, *"create folder MNO in Documents and put TKO.TXT inside"*) into structured milestones executed cleanly across isolated context windows.
 
 - **Smart Email Compose & Reply**  
-  Works with Apple Mail and Gmail—opens Compose/Reply via Accessibility, Live Menu Bar indexing, or 60ms Apple Vision OCR, drafts context-aware replies using your Mac user identity, fills fields atomically, and hovers over **Send** for your final confirmation.
+  Works with Apple Mail and Gmail. Opens Compose or Reply via Accessibility, Live Menu Bar indexing, or 60ms Apple Vision OCR, drafts context-aware replies using your Mac user identity, fills fields atomically, and hovers over **Send** for your final confirmation.
 
 - **Deterministic Finder & System Automation**  
   - **Finder:** Create folders and files, batch-organize, rename, move, or trash items natively without fragile menu hunting.
@@ -52,7 +52,7 @@
 
 - **macOS 14.0 (Sonoma)** or newer (macOS 15 Sequoia supported)
 - **Apple Silicon Mac** (M1 / M2 / M3 / M4)
-- **16 GB Unified Memory recommended** (runs a 4-bit 4B MLX model ~2.3 GB)
+- **16 GB Unified Memory recommended** (runs a 4-bit 4B MLX model, ~2.3 GB)
 - **Xcode 15+** *(only required if building from source)*
 
 ---
@@ -90,7 +90,7 @@
 ## Known Limitations (v0.1 Beta)
 
 - Works best in native macOS apps (Finder, Mail, Notes, Safari, System Settings) and standard web views.
-- Non-native UI frameworks (such as Microsoft Word or heavy Electron apps) can expose limited Accessibility trees—use **Semantic Teach IndeX** to record reliable workflows for those apps.
+- Non-native UI frameworks (such as Microsoft Word or heavy Electron apps) can expose limited Accessibility trees. Use **Semantic Teach IndeX** to record reliable workflows for those apps.
 - Always keep `Esc` in mind (or move your mouse) if you want to immediately interrupt an automated cursor sequence.
 
 ---
