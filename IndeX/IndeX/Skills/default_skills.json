@@ -1,0 +1,35 @@
+[
+  {
+    "goalPattern": "send email using mail app",
+    "triggers": ["send an email", "email someone", "write email to", "compose email"],
+    "steps": [
+      "open_app: Mail",
+      "shortcut: cmd+n",
+      "type_text: <recipient email> with press_enter: true",
+      "click_tag: Subject field -> type_text: <subject>",
+      "click_tag: Message body -> type_text: <body>",
+      "shortcut: cmd+shift+d"
+    ],
+    "notes": "After cmd+n, the 'To' field is already focused. Pressing Enter confirms the recipient chip before moving to Subject.",
+    "successCount": 10
+  },
+  {
+    "goalPattern": "search youtube for a video",
+    "triggers": ["play on youtube", "search youtube", "look up on youtube", "youtube video"],
+    "steps": [
+      "open_url: https://www.youtube.com/results?search_query=<url_encoded_query>",
+      "click_tag: first video link in results"
+    ],
+    "notes": "Opening the search results URL directly skips opening Safari and typing into the search bar.",
+    "successCount": 10
+  },
+  {
+    "goalPattern": "search google for information",
+    "triggers": ["google search", "search the web for", "look up", "find online"],
+    "steps": [
+      "open_url: https://www.google.com/search?q=<url_encoded_query>"
+    ],
+    "notes": "Single-step deterministic URL open; mark done immediately once loaded unless user asked to click a result.",
+    "successCount": 10
+  }
+]
