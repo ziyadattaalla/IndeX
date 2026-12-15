@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/16adc635-8962-466a-b6a3-e7efd9b25099
+
 # IndeX: Local AI Smart Cursor for macOS
 
 **IndeX** is a 100% local, privacy-first AI Smart Cursor for Apple Silicon Macs. Trigger it anywhere with a single key to write, edit, translate, manage files, control system settings, reply to emails, and teach repeatable workflows. Powered entirely on-device using MLX (`Qwen3-4B-Instruct-2507-4bit`) and Apple's offline Speech & Vision frameworks.
